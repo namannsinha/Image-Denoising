@@ -1,6 +1,6 @@
-# ClearPixel – Deep Learning Image Denoising
+# Deep Learning Image Denoising
 
-ClearPixel is a Deep Learning project that removes artificial Gaussian noise from images using a custom **Convolutional Autoencoder** built with TensorFlow and Keras.
+This project is a Deep Learning project that removes artificial Gaussian noise from images using a custom **Convolutional Autoencoder** built with TensorFlow and Keras.
 
 ## Overview
 
